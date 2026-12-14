@@ -5,13 +5,13 @@ ScamSenseAI is an AI-powered Android application that helps users identify suspi
 ## 📸 App Screenshots
 
 ### 1. Dashboard
-![Dashboard](screenshots/homescreen1.png)
-![Dashboard](screenshots/homescreen2.png)
+![Dashboard](screenshots/homescreen_1.png)
+![Dashboard](screenshots/homescreen_2.png)
 
 ### 2. Message Detector
-![Message Detector](screenshots/message_detector1.png)
-![Message Detector](screenshots/message_detector2.png)
-![Message Detector](screenshots/message_detector3.png)
+![Message Detector](screenshots/message_detector_1.png)
+![Message Detector](screenshots/message_detector_2.png)
+![Message Detector](screenshots/message_detector_3.png)
 
 ### 3. Fake Job Detector
 ![Fake_Job_Detector](screenshots/fake_job_1.png)
@@ -28,21 +28,21 @@ ScamSenseAI is an AI-powered Android application that helps users identify suspi
 ![AI Risk Intelligence](screenshots/ai_risk_intelli_2.png)
 
 ### 6. AI Health Dashboard
-![AI Health](screenshots/ai_health1.png)
-![AI Health](screenshots/ai_health2.png)
-![AI Health](screenshots/ai_health3.png)
+![AI Health](screenshots/ai_health_1.png)
+![AI Health](screenshots/ai_health_2.png)
+![AI Health](screenshots/ai_health_3.png)
 
 ### 7. Scan History
-![Scan History](screenshots/historyscreen1.png)
-![Scan History](screenshots/historyscreen2.png)
-![Scan History](screenshots/historyscreen3.png)
+![Scan History](screenshots/historyscreen_1.png)
+![Scan History](screenshots/historyscreen_2.png)
+![Scan History](screenshots/historyscreen_3.png)
 
-### 7. Trending
+### 8. Trending
 ![Trending](screenshots/trendingscreen_1.png)
 ![Trending](screenshots/trendingscreen_2.png)
 ![Trending](screenshots/trendingscreen_3.png)
 
-### 8. Settings
+### 9. Settings
 ![Settings](screenshots/settingscreen_1.png)
 ![Settings](screenshots/settingscreen_2.png)
 ![Settings](screenshots/settingscreen_3.png)
